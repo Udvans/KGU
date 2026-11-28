@@ -1,0 +1,13 @@
+body{background-image: url("fone.jpg"); background-size: cover; margin: 0;}
+a{padding: 5px; text-decoration: none;}
+.cont{position:absolute; left:14%; width: 70%; height: 70px; background-color: rgba(255, 255, 255, 0.766); font-family: Calibri; font-size: 33px; margin:0}
+p{font-size: 25px;}
+table {	width: 1400px; background-color: rgba(240, 248, 255, 0.688);}
+th, td { padding: 7px 10px 10px 10px; width: 200 px;}
+th {    text-transform: uppercase;
+        border-bottom: 2px solid #111111;
+        border-top: 1px solid #999;
+        text-align: left;}
+tr.even { background-color: #6f71ae;}
+tr:hover { background-color:#6f71ae;}
+.text{width: 1400px; background-color: rgba(240, 248, 255, 0.688); }

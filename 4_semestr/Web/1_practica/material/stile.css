@@ -1,0 +1,9 @@
+body{background-color: aliceblue;  margin: 0;}
+nav{font-family: Calibri; font-size: 250%;}
+a{color: black; text-decoration:none; padding: 14px;}
+nav a:hover, nav a.current {color: #000000;}
+header{background-color: rgb(216, 175, 255); height: 100px;}
+p{font-family: Calibri; font-size: 155%;}
+TD.leftcol {width: 600px;  vertical-align: top; background-color: blanchedalmond; 
+            display: flex; justify-content: center ; align-items: center;}
+li{font-size: 23px; list-style-type: circle; list-style-position: inside;}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест по языку Java</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Фрейм с вопросами -->
+        <div class="questions-frame">
+            <h1> Тест по языку Java</h1>
+            
+            <form id="testForm">
+                
+                <div class="question">
+                    <h3>1. Какой метод является точкой входа в программу на Java?</h3>
+                    <div class="options">
+                        <label><input type="radio" name="q1" value="a"> start()</label>
+                        <label><input type="radio" name="q1" value="b"> main()</label>
+                        <label><input type="radio" name="q1" value="c"> init()</label>
+                        <label><input type="radio" name="q1" value="d"> run()</label>
+                    </div>
+                </div>
+                
+                
+                <div class="question">
+                    <h3>2. Какое ключевое слово используется для создания объекта в Java?</h3>
+                    <div class="options">
+                        <label><input type="radio" name="q2" value="a"> new</label>
+                        <label><input type="radio" name="q2" value="b"> create</label>
+                        <label><input type="radio" name="q2" value="c"> instance</label>
+                        <label><input type="radio" name="q2" value="d"> object</label>
+                    </div>
+                </div>
+                
+                
+                <div class="question">
+                    <h3>3. Что произойдёт, если попытаться обратиться к элементу массива за пределами его границ?</h3>
+                    <div class="options">
+                        <label><input type="radio" name="q3" value="a"> Выведется null</label>
+                        <label><input type="radio" name="q3" value="b"> Будет выброшено исключение ArrayIndexOutOfBoundsException</label>
+                        <label><input type="radio" name="q3" value="c"> Программа автоматически расширит массив</label>
+                        <label><input type="radio" name="q3" value="d"> Компилятор выдаст ошибку</label>
+                    </div>
+                </div>
+                
+                
+                <div class="question">
+                    <h3>4. Какой модификатор доступа делает член класса доступным только внутри этого класса?</h3>
+                    <div class="options">
+                        <label><input type="radio" name="q4" value="a"> public</label>
+                        <label><input type="radio" name="q4" value="b"> protected</label>
+                        <label><input type="radio" name="q4" value="c"> private</label>
+                        <label><input type="radio" name="q4" value="d"> По умолчанию (без модификатора)</label>
+                    </div>
+                </div>
+                
+                
+                <div class="question">
+                    <h3>5. Что такое JVM?</h3>
+                    <div class="options">
+                        <label><input type="radio" name="q5" value="a"> Java Virtual Manager</label>
+                        <label><input type="radio" name="q5" value="b"> Java Virtual Machine</label>
+                        <label><input type="radio" name="q5" value="c"> Java Variable Method</label>
+                        <label><input type="radio" name="q5" value="d"> Java Visual Model</label>
+                    </div>
+                </div>
+                
+                <!-- Кнопки -->
+                <div class="buttons">
+                    <button type="button" class="check-btn" onclick="checkAnswers()">Проверить</button>
+                    <button type="button" class="reset-btn" onclick="resetForm()">Стереть</button>
+                </div>
+                
+                <!-- Результат -->
+                <div class="result-container">
+                    <label for="result">Результат:</label>
+                    <span id="result">-</span>
+                </div>
+            </form>
+        </div>
+        
+        <!-- Фрейм с изображением -->
+        <div class="image-frame">
+            <img src="computer-program-coding-screen.png" 
+                alt="Web Programming">
+        </div>
+    </div>
+    
+    <script src=".js"></script>
+</body>
+</html>

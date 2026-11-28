@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="material/stile.css">
+    <meta charset="UTF-8">
+    <title>2 практика</title>
+</head>
+
+<body>
+    <header>
+        <div >
+            <nav>
+            <a href="../master.html"><img src="../material/Zv2.png" width="50" height="50"></a>
+            <p>Форма оформления заказа</p>
+            </nav>
+            
+        </div>
+    </header>
+
+    <form  method="post" name="форма" class="forma">
+
+    <div>
+    <p>В какой город оформлять доставку?</p>
+    <select name="tech" class="resset">
+        <option value="0" selected> Не выбрано</option>
+        <option value="1" > Москва</option>
+        <option value="2" > Екатеринбург</option>
+        <option value="3" > Тюмень</option>
+        <option value="4" > Казань</option>
+        <option value="5" > Липецк</option>
+        <option value="6" > Краснодар</option>
+        <option value="7" > Курган</option>
+        <option value="8" > Санкт-Питербург</option>
+        <option value="9" > Минск</option>
+    </select>
+    </div>
+    <br>
+
+    <div>
+    <p>Какая техника вас интересует?</p>
+    <select name="tech" class="resset">
+        <option value="0" selected> Не выбрано</option>
+        <option value="1" > Компьютеры</option>
+        <option value="2" > Серверы</option>
+        <option value="3" > Периферия</option>
+        <option value="4" > Ноутбуки</option>
+        <option value="5" > Мониторы</option>
+        <option value="6" > Кабели</option>
+    </select><br>
+    </div>
+    <br>
+
+    <div>
+    <p>Введите своё имя:</p>
+    <input type="text" name="name" id="name" required /><br>
+    </div>
+    <br>
+
+    <div>
+      <p>Введите вашу электронную почту: </p>
+      <input type="email" name="email" id="email" required /><br>
+    </div>
+    <br>
+
+    <div>
+        <p>Особые пожелания.</p>
+        <textarea name="comment" rows="4" cols="50"></textarea><br>
+    </div>
+    <br>
+
+    <div class="form-example">
+    <input class="resset" type="reset"  value="Очистить. " />&nbsp
+    <input class="resset" type="submit" value="Отправить." />
+    </div>
+    <br>
+
+    <fotter>
+        <p>Вычислительная техника "Синичка"</p>
+    </fotter>
+</form>
+</body>
+</html>

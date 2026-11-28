@@ -1,0 +1,11 @@
+body{background-image: url("./fon.jpg"); background-size: cover;  margin: 0;}
+a{color: black; text-decoration:none; padding: 14px;}
+nav a:hover, nav a.current {color: #000000;}
+header{background-color: rgb(106, 169, 135); height: 75px;}
+p{font-family: Calibri; font-size: 145%; margin:0 }
+input { font-size: 24px;}
+.resset{width: 200px;}
+.forma{width: 780px; background-color: rgba(240, 248, 255, 0.598);}
+div{margin: 0;}
+select{font-size: 24px;}
+nav { height: 75px; font-family: Calibri; display: flex; justify-content: center ; align-items: center;}
