@@ -1,0 +1,17 @@
+class Button:
+    def __init__(self):
+        self.clicks=0
+
+    def click(self):
+        self.clicks+=1
+
+    def get_click_count(self):
+        return self.clicks
+
+    def reset(self):
+        self.clicks=0
+
+
+button = Button()
+button.click()
+print(button.get_click_count())
